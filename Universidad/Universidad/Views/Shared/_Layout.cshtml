@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema Universitario - @ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="/" class="logo">Sistema Universitario</a>
+                @if (User.Identity.IsAuthenticated){
+                <ul class="nav-menu">
+                    <li class="nav-item"><a class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Home" ? "active" : "")" href="/">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Estudiantes" ? "active" : "")" href="/Estudiantes">Estudiantes</a></li>
+                    <li class="nav-item"><a class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Cursoes" ? "active" : "")" href="/Cursoes">Cursos</a></li>
+                    <li class="nav-item"><a class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Inscripciones" ? "active" : "")" href="/Inscripciones">Inscripciones</a></li>
+                </ul>
+                }
+                <partial class="nav-link" name="_LoginPartial" />
+
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main>
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 - Sistema Universitario - Desarrollado con ASP.NET Core</p>
+        </div>
+    </footer>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

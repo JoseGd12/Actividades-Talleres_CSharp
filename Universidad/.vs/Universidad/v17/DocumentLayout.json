@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jose\\Desktop\\Programcion_orientada_a_objetos_C\\Universidad\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{523AA514-45A3-4C71-91B7-46F60C342A7D}|Universidad\\Universidad.csproj|c:\\users\\jose\\desktop\\programcion_orientada_a_objetos_c\\universidad\\universidad\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{523AA514-45A3-4C71-91B7-46F60C342A7D}|Universidad\\Universidad.csproj|solutionrelative:universidad\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523AA514-45A3-4C71-91B7-46F60C342A7D}|Universidad\\Universidad.csproj|c:\\users\\jose\\desktop\\programcion_orientada_a_objetos_c\\universidad\\universidad\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523AA514-45A3-4C71-91B7-46F60C342A7D}|Universidad\\Universidad.csproj|solutionrelative:universidad\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523AA514-45A3-4C71-91B7-46F60C342A7D}|Universidad\\Universidad.csproj|c:\\users\\jose\\desktop\\programcion_orientada_a_objetos_c\\universidad\\universidad\\models\\universidaddb908context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523AA514-45A3-4C71-91B7-46F60C342A7D}|Universidad\\Universidad.csproj|solutionrelative:universidad\\models\\universidaddb908context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523AA514-45A3-4C71-91B7-46F60C342A7D}|Universidad\\Universidad.csproj|c:\\users\\jose\\desktop\\programcion_orientada_a_objetos_c\\universidad\\universidad\\universidad.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{523AA514-45A3-4C71-91B7-46F60C342A7D}|Universidad\\Universidad.csproj|solutionrelative:universidad\\universidad.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UniversidadDb908Context.cs",
+              "DocumentMoniker": "C:\\Users\\Jose\\Desktop\\Programcion_orientada_a_objetos_C\\Universidad\\Universidad\\Models\\UniversidadDb908Context.cs",
+              "RelativeDocumentMoniker": "Universidad\\Models\\UniversidadDb908Context.cs",
+              "ToolTip": "C:\\Users\\Jose\\Desktop\\Programcion_orientada_a_objetos_C\\Universidad\\Universidad\\Models\\UniversidadDb908Context.cs",
+              "RelativeToolTip": "Universidad\\Models\\UniversidadDb908Context.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwD8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T20:17:41.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jose\\Desktop\\Programcion_orientada_a_objetos_C\\Universidad\\Universidad\\Program.cs",
+              "RelativeDocumentMoniker": "Universidad\\Program.cs",
+              "ToolTip": "C:\\Users\\Jose\\Desktop\\Programcion_orientada_a_objetos_C\\Universidad\\Universidad\\Program.cs",
+              "RelativeToolTip": "Universidad\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T19:46:48.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Universidad",
+              "DocumentMoniker": "C:\\Users\\Jose\\Desktop\\Programcion_orientada_a_objetos_C\\Universidad\\Universidad\\Universidad.csproj",
+              "RelativeDocumentMoniker": "Universidad\\Universidad.csproj",
+              "ToolTip": "C:\\Users\\Jose\\Desktop\\Programcion_orientada_a_objetos_C\\Universidad\\Universidad\\Universidad.csproj",
+              "RelativeToolTip": "Universidad\\Universidad.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-04T19:19:09.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jose\\Desktop\\Programcion_orientada_a_objetos_C\\Universidad\\Universidad\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Universidad\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Jose\\Desktop\\Programcion_orientada_a_objetos_C\\Universidad\\Universidad\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Universidad\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T03:56:47.586Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
